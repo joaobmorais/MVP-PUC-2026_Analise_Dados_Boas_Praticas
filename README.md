@@ -14,7 +14,7 @@ O MVP tem como foco a análise exploratória do conjunto *Hotel Booking Demand* 
 MVP-PUC-2026_Analise_Dados_Boas_Praticas/
 │
 ├── notebook/
-│   └── Notebook Collab
+│   └── MVP_2026_PUC_João_Bruno_A_M_Analise_Dados_e_Boas_Práticas.ipynb
 │
 ├── dataset/
 │   └── hotel_bookings.csv
